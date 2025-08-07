@@ -1,0 +1,126 @@
+* {
+    color: white;
+}
+
+.w-45{
+    width: 450px;
+}
+h2 {
+    font-weight: inherit;
+}
+
+:root {
+    --clr: #1ABC9C;
+    --text-head: #1A252F;
+}
+
+.bg-vip {
+    background-color: var(--clr);
+}
+
+.text-clr {
+    color: var(--text-head);
+}
+
+.navbar-brand {
+    font-size: 32px;
+}
+
+.navbar-nav .nav-link.active,
+.navbar-nav .nav-link.show {
+    background-color: #1ABC9C;
+    padding: 8px;
+    border-radius: 10px;
+
+}
+
+.nav-item {
+    width: fit-content;
+    margin-inline: 10px;
+    font-size: 16px;
+    text-transform: uppercase;
+}
+
+
+
+.titlePage {
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+.titlePage h2 {
+    font-size: 40px;
+
+}
+
+.star {
+    position: relative;
+}
+
+.star::before {
+    content: '';
+    width: 30%;
+    height: 4px;
+    background-color: white;
+    position: absolute;
+    top: 50%;
+    left: 30px;
+}
+
+.star::after {
+    content: '';
+    width: 30%;
+    height: 4px;
+    background-color: white;
+    position: absolute;
+    top: 50%;
+    right: 30px;
+}
+
+.star2 {
+    position: relative;
+}
+
+.star2 i {
+    color: var(--text-head);
+}
+
+.star2::before {
+    content: '';
+    width: 30%;
+    height: 4px;
+    background-color: var(--text-head);
+    position: absolute;
+    top: 50%;
+    left: 30px;
+}
+
+.star2::after {
+    content: '';
+    width: 30%;
+    height: 4px;
+    background-color: var(--text-head);
+    position: absolute;
+    top: 50%;
+    right: 30px;
+}
+
+.nav-sty {
+    background-color: #2C3E50;
+
+}
+
+.navbar-brand {
+    color: white !important;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+.nav-link {
+    color: white !important;
+    font-weight: bold;
+}
+
+.f-bg {
+    background-color: #1A252F;
+}

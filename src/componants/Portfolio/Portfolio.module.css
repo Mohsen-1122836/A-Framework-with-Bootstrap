@@ -1,0 +1,19 @@
+.layer {
+    position: absolute;
+    inset: 0;
+    background-color: #1ABC9C;
+    opacity: 0;
+    transition: all 0.5s;
+    cursor: pointer;
+
+}
+
+.inner:hover .layer {
+    opacity: 0.9;
+}
+
+.infoImg {
+    position: fixed;
+    inset: 0;
+    background-color: #1abc9c73;
+}
